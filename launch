@@ -1,0 +1,7 @@
+echo "# product-launch" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/preethika-4/product-launch.git
+git push -u origin main
